@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、Hblock、OISD Basic、StevenBlack hosts、Pollock hosts、anti-AD。
 ! Homepage: https://github.com/nanzhinet/adblockfilters
 ! Source: https://raw.githubusercontent.com/nanzhinet/adblockfilters/main/rules/adblockfilters.txt
-! Version: 20261130003851
-! Last modified: 2026/11/30 00:38:51
-! Blocked Filters: 103884
+! Version: 20261130132010
+! Last modified: 2026/11/30 13:20:10
+! Blocked Filters: 103889
 !
 ###AC_ad
 ###AD_160
@@ -15495,7 +15495,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 -1080x180-
 -120-600.
 -120_600_
--120x600-
+-120x600-$image,subdocument
 -120x600.
 -120x600_
 -1300-x-200-
@@ -30848,6 +30848,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 @@||menshealth.com/*/pubads$script,~third-party
 @@||menshealth.com/*/pubads.ist
 @@||mentalflare.com^$generichide
+@@||meowwolf.com/cdn-cgi/zaraz/s.js$script,~third-party
 @@||meracalculator.com^$generichide
 @@||mercedesclub.cz^$generichide
 @@||messenger.com/groupcall/$stealth=webrtc
@@ -38080,7 +38081,7 @@ ar15.com##.adcol
 ar15.com##.minis
 ar15.com##.stickers
 ar15.com##[href^="/forums/transfers.html"]
-ar15.com,armageddonexpo.com,audiforums.com,f1gamesetup.com,ferrarichat.com,ford-trucks.com,hotrodhotline.com,jaguarforums.com,pypi.org,smashingmagazine.com,thebugle.co.za,wbal.com,webtorrent.io##.sponsors
+ar15.com,armageddonexpo.com,audiforums.com,f1gamesetup.com,ferrarichat.com,ford-trucks.com,fuck-claude.vercel.app,hotrodhotline.com,jaguarforums.com,pypi.org,smashingmagazine.com,thebugle.co.za,wbal.com,webtorrent.io##.sponsors
 arabiaweather.com##.content-side-ad
 arabiaweather.com##.mpu-card
 arabic-for-nerds.com#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", "detect")
@@ -50955,6 +50956,7 @@ freehentaistream.com##.video-banner-dt
 freehentaistream.com##iframe#natheader
 freehentaistream.com##iframe#natundervid
 freehentaistream.com#%#//scriptlet("abort-on-property-read", "dataPopUnder")
+freeicons.io##.ad-div
 freeimages.com##div[class^="istock-block"]
 freeiptvgen.com#%#//scriptlet("abort-current-inline-script", "document.createElement", "adblock")
 freeiptvplayer.net##.iptv_ads
@@ -86714,6 +86716,7 @@ zefoy.com#@#ins.adsbygoogle[data-ad-slot]
 zegtrends.com##.tpm-ads-unit
 zegtrends.com,icutlink.com#%#//scriptlet("prevent-window-open")
 zehnporn.com,freyalist.com,jennylist.xyz,sharkyporn.com,zoompussy.com##.stripper
+zemail.me##div[wire\:name="ad-banner"]
 zena.aktualne.cz##.e-ads-banner
 zenlesslab.com,wutheringlab.com##.e-con-boxed:has(div[id^="pw-incontent"])
 zeny.tiscali.cz##.exchange-box
@@ -91502,6 +91505,7 @@ zzzyk.com###Tinfo
 ||d278b99mxfjjr4.cloudfront.net/wp-content/themes/town-square/assets/js/takeover-ads.js
 ||d2badvwg0mti9p.cloudfront.net/script.js
 ||d2nq0f8d9ofdwv.cloudfront.net/track.js
+||d33wubrfki0l68.cloudfront.net/js/*/js/ad-payment.js$domain=duellinksmeta.com
 ||d3584kspbipfh3.cloudfront.net/cm/
 ||d3mapax0c3izpi.cloudfront.net/lib/ajax/events.js
 ||d3mmnnn9s2dcmq.cloudfront.net/shim/embed.js
@@ -101069,6 +101073,7 @@ zzzyk.com###Tinfo
 ||support.github.com/session/event
 ||support.github.com/session/user
 ||support.google.com/apis/logjourney
+||support.roku.com/api/1.0/uma
 ||supremeadblocker.com^$popup
 ||surace-jujitsu.fr/outils/compteur_php/
 ||surdotly.com/js/Surly.min.js
