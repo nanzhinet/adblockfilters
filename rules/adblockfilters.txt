@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、Hblock、OISD Basic、StevenBlack hosts、Pollock hosts、anti-AD。
 ! Homepage: https://github.com/nanzhinet/adblockfilters
 ! Source: https://raw.githubusercontent.com/nanzhinet/adblockfilters/main/rules/adblockfilters.txt
-! Version: 20261218041151
-! Last modified: 2026/12/18 04:11:51
-! Blocked Filters: 104556
+! Version: 20261218112128
+! Last modified: 2026/12/18 11:21:28
+! Blocked Filters: 104562
 !
 ###AC_ad
 ###AD_160
@@ -16430,7 +16430,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /300-600_
 /300_250_
 /300x150_
-/300x250*.html|$subdocument,domain=kaa.lt|kaa.*
+/300x250*.html|$subdocument,domain=kaa.al|kaa.*
 /300x250-
 /300x250.$image
 /300x250_
@@ -17111,7 +17111,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /_next/static/chunks/*.js$replace=/throw Error\(i\((329|418)\)\)/null/,domain=yf.com.tr|orient-express.com|seiska.fi
 /_nostra/batch
 /_nostra/identity/*
-/_nuxt/*.js?$script,domain=kaa.lt|kaa.*
+/_nuxt/*.js?$script,domain=kaa.al|kaa.*
 /_owa.gif?
 /_ra_lib.js
 /_ra_lib.php
@@ -59156,13 +59156,13 @@ k1nk.co#%#//scriptlet('abort-current-inline-script', '$', 'advCookie')
 k2radio.com,kowb1290.com,koel.com#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
 k2s.cc##.label-360p
 k7d.com,kxdao.net,xiaolz.cn###masonry
-kaa.lt###ad-player-cover
-kaa.lt###page-ad-shield
-kaa.lt,kaa.*###premium-swipey-bar
-kaa.lt,kaa.*##.row > div[class^="col"] > div.text-center:has(> div.hide-button)
-kaa.lt,kaa.*##.row > div[class^="col-"]:has(> div.show-item > div.poster-frame-card)
-kaa.lt,kaa.*##.v-list > a.romantic-highlight
-kaa.lt,kaa.*#%#//scriptlet('abort-on-stack-trace', 'open', 'attemptPopup')
+kaa.al###ad-player-cover
+kaa.al###page-ad-shield
+kaa.al,kaa.*###premium-swipey-bar
+kaa.al,kaa.*##.row > div[class^="col"] > div.text-center:has(> div.hide-button)
+kaa.al,kaa.*##.row > div[class^="col-"]:has(> div.show-item > div.poster-frame-card)
+kaa.al,kaa.*##.v-list > a.romantic-highlight
+kaa.al,kaa.*#%#//scriptlet('abort-on-stack-trace', 'open', 'attemptPopup')
 kaaoszine.fi##.adnm-html-topscroll-frame-wrapper
 kaboompics.com##.photo-advertisement
 kacengeng.com##.pjs-ontop + script + div[id][class*=" "]
@@ -63045,7 +63045,7 @@ mega4upload.net#%#//scriptlet('set-constant', '__dlgState.bait', 'false')
 mega4upload.net#%#//scriptlet('set-constant', '__dlgState.net', 'false')
 mega4upload.net#%#//scriptlet('set-constant', '__dlgState.proof', 'false')
 mega4upload.net#%#//scriptlet('set-constant', '__mpv', '1')
-mega4upload.net,jouasbgo.com,gosbagotui.com,fileguard.cc,kaa.lt,movielinkbd.*,anime4up.rest,1movielinkbd.com#%#//scriptlet('abort-current-inline-script', 'EventTarget.prototype.addEventListener', 'window.open')
+mega4upload.net,jouasbgo.com,gosbagotui.com,fileguard.cc,kaa.al,movielinkbd.*,anime4up.rest,1movielinkbd.com#%#//scriptlet('abort-current-inline-script', 'EventTarget.prototype.addEventListener', 'window.open')
 megacloud.*,megacloud.tube,divicast.com,moviesjoy.plus,goku.to,f2movies.to,moviesjoy.to,sflix.to,vidcloud.pro###overlay-container
 megacloud.tv,divicast.com,moviesjoy.plus,zoechip.com,goku.sx,vidcloud.*###overlay-center
 megadrive-emulator.com##.generalgames_box_home > ul > div[style^="float:right; width:"]
@@ -70806,6 +70806,8 @@ powerleagueprodigy.com#@#ins.adsbygoogle[data-ad-slot]
 poweroutage.us##.cta-inline
 powerpyx.com##.code-block-14
 powiatowa.info#?#.jm-title-wrap > .jm-title:contains(/^REKLAMA$/)
+powvideo.net###keepFloatin
+powvideo.net##iframe[src^="//wontent.powvideo.net/apw.hh"]
 powvideo.net,streamplay.to,uxstyle.com###overlay
 powwideo.*,povvldeo.*,pouvideo.*,povwideo.*,powv1deo.*#%#//scriptlet("prevent-window-open")
 powwideo.*,powcloud.*,powstream.*,povvldeo.*,steampiay.cc,pouvideo.cc###oly
@@ -90684,6 +90686,7 @@ zzzyk.com###Tinfo
 ||ccdm*/Scripts/ccMedia.js
 ||ccement.com/index/index/fetchAd
 ||ccement.com/js/ccement_new/open.js
+||ccm*.hamburg-magazin.de^
 ||ccmeng.com^$third-party
 ||ccoo.cn/mystat.asp
 ||cctime.com/UpLoadFile/201*.gif
@@ -99175,6 +99178,9 @@ zzzyk.com###Tinfo
 ||poweredbyeden.com/widget/tracker/
 ||powforums.com/js/hta.php
 ||powvibeo.*/ben/$subdocument,~third-party
+||powvideo.net/bon/exonat.html
+||powvideo.net/bun/$important
+||powvideo.net/js/pu*/pu*.min.js?v=
 ||poxiao.com/template/default/images/12345.js
 ||ppcdn.it/iol/tracklib.3.js
 ||ppcnt.*/go.php?id=$popup

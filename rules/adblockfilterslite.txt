@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、Hblock、OISD Basic、StevenBlack hosts、Pollock hosts、anti-AD。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/nanzhinet/adblockfilters
 ! Source: https://raw.githubusercontent.com/nanzhinet/adblockfilters/main/rules/adblockfilterslite.txt
-! Version: 20261218041151
-! Last modified: 2026/12/18 04:11:51
-! Blocked Filters: 43054
+! Version: 20261218112128
+! Last modified: 2026/12/18 11:21:28
+! Blocked Filters: 43055
 !
 ###AC_ad
 ###AD_160
@@ -16250,7 +16250,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /300-600_
 /300_250_
 /300x150_
-/300x250*.html|$subdocument,domain=kaa.lt|kaa.*
+/300x250*.html|$subdocument,domain=kaa.al|kaa.*
 /300x250-
 /300x250.$image
 /300x250_
@@ -16931,7 +16931,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /_next/static/chunks/*.js$replace=/throw Error\(i\((329|418)\)\)/null/,domain=yf.com.tr|orient-express.com|seiska.fi
 /_nostra/batch
 /_nostra/identity/*
-/_nuxt/*.js?$script,domain=kaa.lt|kaa.*
+/_nuxt/*.js?$script,domain=kaa.al|kaa.*
 /_owa.gif?
 /_ra_lib.js
 /_ra_lib.php
@@ -32860,11 +32860,11 @@ jzzo.com,xxxvogue.net###embed-overlay
 jzzo.com,xxxvogue.net###parrot
 k2radio.com,kowb1290.com,koel.com#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
 k7d.com,kxdao.net,xiaolz.cn###masonry
-kaa.lt,kaa.*###premium-swipey-bar
-kaa.lt,kaa.*##.row > div[class^="col"] > div.text-center:has(> div.hide-button)
-kaa.lt,kaa.*##.row > div[class^="col-"]:has(> div.show-item > div.poster-frame-card)
-kaa.lt,kaa.*##.v-list > a.romantic-highlight
-kaa.lt,kaa.*#%#//scriptlet('abort-on-stack-trace', 'open', 'attemptPopup')
+kaa.al,kaa.*###premium-swipey-bar
+kaa.al,kaa.*##.row > div[class^="col"] > div.text-center:has(> div.hide-button)
+kaa.al,kaa.*##.row > div[class^="col-"]:has(> div.show-item > div.poster-frame-card)
+kaa.al,kaa.*##.v-list > a.romantic-highlight
+kaa.al,kaa.*#%#//scriptlet('abort-on-stack-trace', 'open', 'attemptPopup')
 kafan.cn##a[href*="nameidi."]
 kafeteria.pl,autokult.pl,fitness.wp.pl,komorkomania.pl,gadzetomania.pl,fotoblogia.pl#?#div[class*=" "] > div[class]:first-child + img[src^="https://i.wpimg.pl/100x0/"]:upward(1)
 kaifu.com##.adv_slide
@@ -33729,7 +33729,7 @@ medonet.pl,onet.pl#$#div[class*="ad" i][style^="width: 1px; height: 1px; positio
 medonet.pl,plejada.pl,onet.pl,auto-swiat.pl,komputerswiat.pl##.ods-ads__ph
 medsci.cn##.adv1201
 mefcl.com##article:has(span.sticky-icon)
-mega4upload.net,jouasbgo.com,gosbagotui.com,fileguard.cc,kaa.lt,movielinkbd.*,anime4up.rest,1movielinkbd.com#%#//scriptlet('abort-current-inline-script', 'EventTarget.prototype.addEventListener', 'window.open')
+mega4upload.net,jouasbgo.com,gosbagotui.com,fileguard.cc,kaa.al,movielinkbd.*,anime4up.rest,1movielinkbd.com#%#//scriptlet('abort-current-inline-script', 'EventTarget.prototype.addEventListener', 'window.open')
 megacloud.*,megacloud.tube,divicast.com,moviesjoy.plus,goku.to,f2movies.to,moviesjoy.to,sflix.to,vidcloud.pro###overlay-container
 megacloud.tv,divicast.com,moviesjoy.plus,zoechip.com,goku.sx,vidcloud.*###overlay-center
 megalink.*,1link.vip,oko.sh##.box-main > center > a > img
@@ -39922,6 +39922,7 @@ zzztube.com,videoporn.tube##.b-random-column
 ||ccdm*/Scripts/ccMedia.js
 ||ccement.com/index/index/fetchAd
 ||ccement.com/js/ccement_new/open.js
+||ccm*.hamburg-magazin.de^
 ||ccoo.cn/mystat.asp
 ||cctime.com/UpLoadFile/201*.gif
 ||cctv.com/Library/a2.js
