@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、Hblock、OISD Basic、StevenBlack hosts、Pollock hosts、anti-AD。
 ! Homepage: https://github.com/nanzhinet/adblockfilters
 ! Source: https://raw.githubusercontent.com/nanzhinet/adblockfilters/main/rules/adblockfilters.txt
-! Version: 20261225045809
-! Last modified: 2026/12/25 04:58:09
-! Blocked Filters: 103985
+! Version: 20261225115816
+! Last modified: 2026/12/25 11:58:16
+! Blocked Filters: 103988
 !
 ###AC_ad
 ###AD_160
@@ -27233,6 +27233,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 @@||dcode.fr^$generichide
 @@||dd.auspost.com.au/tags.js$script,~third-party
 @@||dd.blackhawknetwork.com.first-party-js.datadome.co^$domain=redeem.rewardlink.com
+@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dd.goflink.com.first-party-js.datadome.co^$domain=goflink.com
 @@||dd.jaycar.com.au.first-party-js.datadome.co^$script,third-party,domain=jaycar.com.au
 @@||dd.qa.moneygram.com.first-party-js.datadome.co^$script,xmlhttprequest,domain=moneygram.com
@@ -33872,7 +33873,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 @@||t.fadijo.uno/redirect/$domain=winporn.net
 @@||t.huv.kr/thumb_crop_resize.php$stealth=referrer
 @@||t.propbn.com/redirect/?spot_id=$domain=proporn.com
-@@||t24yedekyayin36.xyz/*.jpg$stealth=referrer,domain=taraftarium24bjk41.com
+@@||t24yedekyayin36.xyz/*.jpg$stealth=referrer,domain=taraftarium24bjk43.com
 @@||t7z.cupid.iqiyi.com/mixer$domain=iqiyi.com
 @@||tab.gladly.io/newtab/|$document,subdocument
 @@||tab.gladly.io/newtab/|$document,subdocument,badfilter
@@ -48910,7 +48911,7 @@ fapeza.com#$#.navbar { margin-top: 0 !important; }
 fapeza.com#$#.superberb { display: none !important; }
 fapfolder.club##.global-promo-banner
 fapfolder.club##.hbanner
-fapfolder.club##a[href^="https://adsbrothermonnk.lat/"]
+fapfolder.club##a[href^="https://adsbrothermonnk"]
 fapfolder.club##a[href^="https://undress.cc/"]
 fapfolder.club##a[href^="https://www.kc4xmp9o.com/"]
 fapgoat.com##.col-asside > .asside-thumb[data-live]
@@ -50013,6 +50014,7 @@ fnjiasu.com##.sidebar_download
 fnjiasu.com##.swiper-container
 fnlondon.com##.grid__content_padded_bottom_border:has(> .adWrapper)
 fnlondon.com##.grid__rail_top:has(> .adWrapper)
+focus-news.net#@##ads-container
 focus.cn##.index-app-download
 focus.cn##.module-common-float-im
 focus.cn##.qhb-fixed
@@ -98327,6 +98329,7 @@ zzzyk.com###Tinfo
 ||pisshamster.com/prerolls/
 ||pites.cc/js/top.php
 ||piwik.*.vn^
+||pix11.com/CvbtpUrj/init.js
 ||pixabay.com/static/img/publisher/*_ad_
 ||pixel*.adswizz.com
 ||pixel*.production-public.tubi.io^
